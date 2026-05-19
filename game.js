@@ -9,6 +9,9 @@ const backBtn = document.getElementById("backBtn");
 const homeBtn = document.getElementById("homeBtn");
 const shareBtn = document.getElementById("shareBtn");
 
+const titleImage =
+  document.getElementById("titleImage");
+
 const timeText = document.getElementById("timeText");
 
 const gameArea = document.getElementById("gameArea");
@@ -522,6 +525,8 @@ function startGame(){
 
 startBtn.addEventListener("click",startGame);
 
+titleImage.addEventListener("click",startGame);
+
 retryBtn.addEventListener("click",()=>{
   location.reload();
 });
@@ -544,7 +549,7 @@ shareBtn.addEventListener("click",()=>{
 無料ブラウザゲーム
 「雨漏り酒盛り」
 
-https://afoolhippo.github.io/game24/
+https://afoolhippo.github.io/game25/
 
 #雨漏り酒盛り
 #カバゲーセン`;
