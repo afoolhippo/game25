@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>雨漏り酒盛り</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="titleScreen">
+
+  <img src="title.png" id="titleImage">
+
+  <div id="ruleText">
+    雨漏りの音を、<br>
+    なんとなく整えるゲーム。
+  </div>
+
+  <button id="startBtn">
+    タップしてスタート
+  </button>
+
+</div>
+
+<div id="gameScreen" class="hidden">
+
+  <div id="topBar">
+    <div id="timeText">残り 45</div>
+    <button id="backBtn">タイトルへ戻る</button>
+  </div>
+
+  <div id="gameArea">
+
+    <img src="bg_room.png" id="bg">
+
+    <div id="dropLayer"></div>
+    <div id="itemLayer"></div>
+    <div id="pushLayer"></div>
+
+    <div id="popupMenu" class="hidden">
+      <div class="popupItem" data-type="cup">🥛</div>
+      <div class="popupItem" data-type="dish">🍽️</div>
+      <div class="popupItem" data-type="bucket">🪣</div>
+    </div>
+
+  </div>
+
+</div>
+
+<div id="resultScreen" class="hidden">
+
+  <div id="resultTitle">
+    今日の雨音診断
+  </div>
+
+  <div id="rankText">
+    「畳JAZZ」
+  </div>
+
+  <div id="rankComment">
+    雨音が、<br>
+    いつのまにかセッションになっていた。
+  </div>
+
+  <div id="resultBox">
+    <canvas id="resultChart" width="220" height="190"></canvas>
+  </div>
+
+  <div id="resultButtons">
+    <button id="shareBtn">Xでシェア</button>
+    <button id="retryBtn">もう1回遊ぶ</button>
+    <button id="homeBtn">カバゲーセンへ</button>
+  </div>
+
+</div>
+
+<script src="game.js"></script>
+
+</body>
+</html>
